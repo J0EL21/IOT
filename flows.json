@@ -1,1 +1,56 @@
-[]
+[
+    {
+        "id": "655c59af97138972",
+        "type": "tab",
+        "label": "Ejercicio 1",
+        "disabled": false,
+        "info": "\"Hola mundo\"",
+        "env": []
+    },
+    {
+        "id": "74bbb9a7324ef822",
+        "type": "inject",
+        "z": "655c59af97138972",
+        "name": "Texto",
+        "props": [
+            {
+                "p": "topic",
+                "vt": "str"
+            },
+            {
+                "p": "payload"
+            }
+        ],
+        "repeat": "",
+        "crontab": "",
+        "once": false,
+        "onceDelay": 0.1,
+        "topic": "Helado",
+        "payload": "chocolate",
+        "payloadType": "str",
+        "x": 190,
+        "y": 100,
+        "wires": [
+            [
+                "71f1c544ed3109d3"
+            ]
+        ]
+    },
+    {
+        "id": "71f1c544ed3109d3",
+        "type": "debug",
+        "z": "655c59af97138972",
+        "name": "Hola Mundo",
+        "active": true,
+        "tosidebar": true,
+        "console": false,
+        "tostatus": false,
+        "complete": "true",
+        "targetType": "full",
+        "statusVal": "",
+        "statusType": "auto",
+        "x": 610,
+        "y": 100,
+        "wires": []
+    }
+]
