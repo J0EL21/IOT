@@ -49,8 +49,8 @@
         "targetType": "full",
         "statusVal": "",
         "statusType": "auto",
-        "x": 610,
-        "y": 100,
+        "x": 410,
+        "y": 120,
         "wires": []
     }
 ]
